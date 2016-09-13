@@ -1,8 +1,8 @@
-#FOR USE WITH UBUNTU 16.04.1
-- THIS SCRIPT WILL ATTEMPT TO DOWNLOAD AND INSTALL ALL PACKAGES AND DEPENDENCIES FOR AND INCLUDING OPENRAVE.
-- THIS WILL PUT ALL FILES IN A FOLDER CALLED "myOpenRAVE" LOCATED IN ~/HOME
-- THE SCRIPT WILL ALSO ATTEMPT TO WRITE TWO LINES TO .bashrc SO THAT OPENRAVE WILL BE AVAILABLE FOR USAGE AT STARTUP
-- EXAMPLE FOR OPENRAVE USAGE: openrave.py --example hanoi 
+####FOR USE WITH UBUNTU 16.04.1
+- This script will attempt to download and install all packages and dependencies for and including OpenRAVE.
+- This will put all files in a folder called "myOpenRAVE" located in ~/HOME
+- The script will also attempt to write two lines to .bashrc so that OpenRAVE will be available for usage at startup
+- Example to run OpenRAVE: openrave.py --example hanoi 
  
 
 ####INSTRUCTIONS: 
