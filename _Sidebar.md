@@ -1,1 +1,1 @@
-[OpenRAVE] (https://github.com/thomaszachry/Team-Epsilon/blob/master/myOpenRAVE/Installation.md)
+[OpenRAVE] (https://github.com/thomaszachry/Team-Epsilon/wiki/OpenRAVE)
