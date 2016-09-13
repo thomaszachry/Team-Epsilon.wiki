@@ -2,7 +2,7 @@
 - This script will attempt to download and install all packages and dependencies for and including OpenRAVE.
 - This will put all files in a folder called "myOpenRAVE" located in ~/HOME
 - The script will also attempt to write two lines to .bashrc so that OpenRAVE will be available for usage at startup
-- Example to run OpenRAVE: `openrave.py --example hanoi 
+- Example to run OpenRAVE: `openrave.py --example hanoi`
  
 
 ####INSTRUCTIONS: 
