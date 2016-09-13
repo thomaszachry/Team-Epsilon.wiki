@@ -1,5 +1,5 @@
-[HOME] (https://github.com/thomaszachry/Team-Epsilon/wiki)
+**[HOME] (https://github.com/thomaszachry/Team-Epsilon/wiki)**
 
-[OpenRAVE] (https://github.com/thomaszachry/Team-Epsilon/wiki/OpenRAVE)
+**[OpenRAVE] (https://github.com/thomaszachry/Team-Epsilon/wiki/OpenRAVE)**
 
-[GitHub] (https://github.com/thomaszachry/Team-Epsilon/wiki/GitHub-Command)
+**[GitHub] (https://github.com/thomaszachry/Team-Epsilon/wiki/GitHub-Command)**
