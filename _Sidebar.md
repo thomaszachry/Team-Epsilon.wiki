@@ -1,8 +1,8 @@
 **[HOME] (https://github.com/thomaszachry/Team-Epsilon/wiki)**
 
-**[OpenRAVE] (https://github.com/thomaszachry/Team-Epsilon/wiki/OpenRAVE)**
-
 **[OpenCV] (https://github.com/thomaszachry/Team-Epsilon/wiki/OpenCV)**
+
+**[OpenRAVE] (https://github.com/thomaszachry/Team-Epsilon/wiki/OpenRAVE)**
 
 **[SCARA] (https://github.com/thomaszachry/Team-Epsilon/wiki/SCARA)**
 
