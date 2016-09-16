@@ -6,7 +6,7 @@
  
 
 ####INSTRUCTIONS: 
-1. Download [script.sh] (https://raw.githubusercontent.com/thomaszachry/Team-Epsilon/master/myOpenRAVE/script.sh)
+1. Download [script.sh] (https://raw.githubusercontent.com/thomaszachry/Team-Epsilon/master/OpenRAVE/script.sh)
   - or if you have cloned our git repository, open up the Terminal and `cd Team-Epsilon/OpenRAVE` and skip to **Step 4**
 2. Right-click downloaded file, go to "Permissions" tab, check "Allow executing file as program"
 3.	Open up the Terminal in the folder containing script.sh
