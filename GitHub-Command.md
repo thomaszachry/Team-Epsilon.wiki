@@ -4,12 +4,12 @@
 
 ####How to create new branch
 - `git checkout -b my_branch` (create a new branch named my_branch locally, and switch to it)
-- `git push origin` (this will make the branch available on github page
-)
+- `git push origin` (this will make the branch available on github page)
+
 ####How to push updates to branch after modifying/adding the files locally
-- `git add file_modified`
-- `git commit -m "what is updated"`
-- `git push origin my_branch` (replace 'my_branch' with 'master' if want to push directly to master )
+- `git add file_modified` (will add the files that added/changed to list that will be uploaded)
+- `git commit -m "what is updated"` (just a friendly message)
+- `git push origin my_branch` (upload to github page in my_branch branch )
 
 ####How to move file from a branch to master
 - `git checkout master`
