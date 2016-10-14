@@ -12,7 +12,7 @@
 - `git push origin my_branch` (upload to github page in my_branch branch )
 
 ####How to move file from a branch to master
-- `git checkout master`
+- `git checkout master` (switch to branch master)
 - `git checkout my_branch -- my_file`
 - `git add my_file`
 - `git commit -m "my_message"`
