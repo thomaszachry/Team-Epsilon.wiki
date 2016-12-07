@@ -20,3 +20,6 @@
   - `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$(openrave-config --python-dir)/openravepy/_openravepy_`
   - `export PYTHONPATH=$PYTHONPATH:$(openrave-config --python-dir)`
 
+####INVERSE KINEMATICS FIX
+1. Download [ikfix.sh] (https://raw.githubusercontent.com/thomaszachry/Team-Epsilon/master/OpenRAVE/ikfix.sh)
+2. Execute the script, or do it manually if you have different pathing for Python Sympy, ie: `/usr/lib/python2.7/` instead of `/usr/local/lib/python2.7/`
