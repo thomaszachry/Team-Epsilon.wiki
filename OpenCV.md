@@ -1,10 +1,14 @@
-This [script] (https://raw.githubusercontent.com/thomaszachry/Team-Epsilon/master/OpenCV/OpenCVAnaconda.sh) will attempt to install OpenCV and OpenCV3 for **Anaconda Python 3.5**
+This [script] (https://raw.githubusercontent.com/thomaszachry/Team-Epsilon/master/OpenCV/OpenCV.sh) will attempt to install OpenCV **Python 2.7**
 ````sh
 #!/bin/bash
-sudo apt-get -y install 
-conda -y install -c https://conda.binstar.org/menpo opencv
-conda -y install -c https://conda.binstar.org/menpo opencv3
-pip -y install imutils
+cd 
+git clone https://github.com/jayrambhia/Install-OpenCV.git
+cd Install-OpenCV
+cd Ubuntu
+sudo ./opencv_latest.sh
+cd
+sudo rm -rf Install-OpenCV
+pip install imutils
 ````
 After the installation has finished, you can verify and see whether cv2 package is working or not by the following commands:
   - `python` (This will launch the python shell)
