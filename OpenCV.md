@@ -1,4 +1,4 @@
-This [script] (https://raw.githubusercontent.com/thomaszachry/Team-Epsilon/master/OpenCV/OpenCV.sh) will attempt to install OpenCV **Python 2.7**
+This [script] (https://raw.githubusercontent.com/thomaszachry/Team-Epsilon/master/OpenCV/OpenCV.sh) will attempt to install OpenCV **Python 2.7** from Jay Rambhia's repo
 ````sh
 #!/bin/bash
 cd 
