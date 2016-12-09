@@ -1,11 +1,7 @@
 **Members**
 
-Thomas Zachry : 
-
-Randy Thien Cao : `randythiencao@yahoo.com`
-
-Charlie Pan : 
-
-Diane Chin : 
-
-Shayan Raza :
+1. Thomas Zachry : 
+2. Randy Thien Cao : `randythiencao@yahoo.com`
+3. Charlie Pan : 
+4. Diane Chin : 
+5. Shayan Raza :
