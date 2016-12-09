@@ -15,4 +15,4 @@ After the installation has finished, you can verify and see whether cv2 package 
   - `import cv2`
   - If no errors showed up, this means the installation has been completed successfully
 
-![](https://github.com/thomaszachry/Team-Epsilon/raw/randy/Misc/Images/OpenCV-install-end.png)
+![](https://github.com/thomaszachry/Team-Epsilon/raw/master/Misc/Images/OpenCV-install-end.png)
