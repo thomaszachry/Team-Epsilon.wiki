@@ -1,4 +1,4 @@
-### ## # **Contact us**
+**Contact us**
 
 Thomas Zachry : 
 
