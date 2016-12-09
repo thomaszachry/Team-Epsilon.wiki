@@ -1,6 +1,5 @@
 ##Members
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
 **[Thomas Zachry] ()                         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**
 **[Randy Thien Cao] (randythiencao@yahoo.com)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**
 **[Charlie Pan] (charliep12110345@gmail.com) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**
